@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+coverage/
+
+# Logs and debugging
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*.local
+
+# IDE/editor folders
+.idea/
+.vscode/
+
+# OS artifacts
+.DS_Store
+
+# Nest CLI cache
+.nestjs-cli
